@@ -214,83 +214,114 @@
         </div>
     </section>
 
-    <!-- Projects Section - Single Featured Project -->
-    <section id="projects" class="py-16 bg-gray-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-12">
-                <h2 class="text-3xl font-bold text-gray-900 mb-4">Featured Project</h2>
-                <div class="w-24 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto mb-6"></div>
-                <p class="text-gray-600 max-w-3xl mx-auto">
-                    My most significant research project pushing the boundaries of medical AI.
-                </p>
-            </div>
-            
-            <!-- Single Featured Project -->
-            <div class="max-w-4xl mx-auto">
-                <div class="bg-white rounded-xl overflow-hidden shadow-xl project-card featured-project">
-                    <div class="md:flex">
-                        <div class="narrowed-blue-section bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center p-8">
-                            <i class="fas fa-brain text-white narrowed-brain-icon pulse-animation"></i>
-                        </div>
-                        <div class="md:w-2/3 p-8">
-                            <div class="flex justify-between items-start mb-4">
-                                <h3 class="text-2xl font-bold text-gray-900">End-Net: A Deep Neural Network for Early Detection of Multiple Neurological Disorders from MRI</h3>
-                                <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full font-medium">Ongoing</span>
-                            </div>
-                            <p class="text-gray-600 mb-6">
-                                Developed End-Net, a 24-layer deep learning framework that leverages convolutional blocks and optimized Inception modules to extract multi-scale features from MRI scans. End-Net achieves 97.6% accuracy, 95.5% precision, and 97.6% recall for early detection of Alzheimer's, multiple sclerosis, and brain tumor diseases.
-                            </p>
-                            <div class="mb-6">
-                                <h4 class="font-semibold text-gray-700 mb-2">Key Features:</h4>
-                                <ul class="list-disc list-inside text-gray-600 space-y-1">
-                                    <li>97.6% accuracy in multi-class classification of three neurological disorders.</li>
-                                    <li>Unified early-stage multi-class classifier for Alzheimer's, Brain Tumor, and MS diseases.</li>
-                                    <li>Explainable AI components for clinical interpretability</li>
-                                    <li>Processing time under 3 seconds per scan</li>
-                                </ul>
-                            </div>
-                            <div class="flex flex-wrap gap-2 mb-6">
-                                <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full">Deep Learning</span>
-                                <span class="bg-purple-100 text-purple-800 text-xs px-3 py-1 rounded-full">Medical Imaging</span>
-                                <span class="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full">Inception</span>
-                                <span class="bg-indigo-100 text-indigo-800 text-xs px-3 py-1 rounded-full">Neurological Disorders</span>
-                            </div>
-                            <div class="flex space-x-4">
-                                <a href="https://end-net.aifatahi.space" class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-md font-medium text-sm transition inline-flex items-center" target="_blank" rel="noopener noreferrer">
-                                    <i class="fas fa-rocket mr-2"></i> Real-time End-Net
-                                </a>
-                                <a href="https://doi.org/10.48550/arXiv.2606.29106" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md font-medium text-sm transition inline-flex items-center" target="_blank" rel="noopener noreferrer">
-                                    <i class="fas fa-file-pdf mr-2"></i> Research Paper
-                                </a>
-                                <a href="#" class="bg-purple-600 hover:bg-purple-700 text-white px-4 py-2 rounded-md font-medium text-sm transition inline-flex items-center" target="_blank" rel="noopener noreferrer">
-                                    <i class="fas fa-code mr-2"></i> View Code
-                                </a>
-                                <a href="https://www.kaggle.com/datasets/alifatahi/multi-class-neurological-disorder-mcnd-dataset" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-md font-medium text-sm transition inline-flex items-center" target="_blank" rel="noopener noreferrer">
-                                    <i class="fas fa-database mr-2"></i> MCND Dataset
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Project Metrics -->
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-12 max-w-4xl mx-auto">
-                <div class="bg-white p-6 rounded-lg shadow-sm text-center">
-                    <div class="text-3xl font-bold text-blue-600 mb-2">97.6%</div>
-                    <div class="text-sm text-gray-600">Detection Accuracy</div>
-                </div>
-                <div class="bg-white p-6 rounded-lg shadow-sm text-center">
-                    <div class="text-3xl font-bold text-purple-600 mb-2">97.6%</div>
-                    <div class="text-sm text-gray-600">F1 Score</div>
-                </div>
-                <div class="bg-white p-6 rounded-lg shadow-sm text-center">
-                    <div class="text-3xl font-bold text-green-600 mb-2">0.1024</div>
-                    <div class="text-sm text-gray-600">Cross-entropy loss</div>
-                </div>
-            </div>
-        </div>
-    </section>
+	<!-- Projects Section - Single Featured Project -->
+	<section id="projects" class="py-16 bg-gray-50">
+		<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+			<div class="text-center mb-12">
+				<h2 class="text-3xl font-bold text-gray-900 mb-4">Featured Project</h2>
+				<div class="w-24 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto mb-6"></div>
+				<p class="text-gray-600 max-w-3xl mx-auto">
+					My flagship research project in deep learning and AI-based neurological disorder classification.
+				</p>
+			</div>
+
+			<!-- Single Featured Project -->
+			<div class="max-w-4xl mx-auto">
+				<div class="bg-white rounded-xl overflow-hidden shadow-xl project-card featured-project">
+					<div class="md:flex">
+						<div class="narrowed-blue-section bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center p-8">
+							<i class="fas fa-brain text-white narrowed-brain-icon pulse-animation"></i>
+						</div>
+
+						<div class="md:w-2/3 p-8">
+							<div class="flex justify-between items-start mb-4">
+								<h3 class="text-2xl font-bold text-gray-900">
+									End-Net: A Deep Multiscale Neural Network for Neurological Disorder Classification from MRI Scans
+								</h3>
+								<span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full font-medium">Ongoing</span>
+							</div>
+
+							<p class="text-gray-600 mb-6">
+								Developed End-Net, a deep learning architecture comprising 16 convolutional layers,
+								two Inception-style modules, and a fully connected classifier for multiscale MRI
+								feature extraction. Evaluated on the MCND dataset across five experimental runs,
+								End-Net achieved 96.45% accuracy, 97.03% precision, 95.00% macro recall,
+								95.90% macro F1 score, and a macro AUC of 0.9983.
+							</p>
+
+							<div class="mb-6">
+								<h4 class="font-semibold text-gray-700 mb-2">Key Features:</h4>
+								<ul class="list-disc list-inside text-gray-600 space-y-1">
+									<li>Unified eight-class classification of Alzheimer's disease, brain tumors, multiple sclerosis, and healthy controls.</li>
+									<li>Evaluated on MCND, comprising 12,148 preprocessed MRI images, including synthetic samples.</li>
+									<li>Highest macro recall and F1 score among ten evaluated deep learning models.</li>
+									<li>96.34% external classification accuracy on 1,503 PMRAM images using a separately trained four-class model.</li>
+									<li>Grad-CAM visualizations for explainable model predictions.</li>
+									<li>60.15 ms median CPU inference time per 210 × 210 image, measuring the model forward pass.</li>
+								</ul>
+							</div>
+
+							<p class="text-sm text-gray-500 mb-6">
+								Research prototype evaluated at the image level. Independent external clinical
+								validation of the complete eight-class model remains a future research objective.
+							</p>
+
+							<div class="flex flex-wrap gap-2 mb-6">
+								<span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full">Deep Learning</span>
+								<span class="bg-purple-100 text-purple-800 text-xs px-3 py-1 rounded-full">Medical Imaging</span>
+								<span class="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full">Multiscale CNN</span>
+								<span class="bg-indigo-100 text-indigo-800 text-xs px-3 py-1 rounded-full">Explainable AI</span>
+							</div>
+
+							<div class="flex flex-wrap gap-3">
+								<a href="https://end-net.aifatahi.space"
+								   class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-md font-medium text-sm transition inline-flex items-center"
+								   target="_blank" rel="noopener noreferrer">
+									<i class="fas fa-rocket mr-2"></i> Real-time End-Net
+								</a>
+
+								<a href="https://doi.org/10.48550/arXiv.2606.29106"
+								   class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md font-medium text-sm transition inline-flex items-center"
+								   target="_blank" rel="noopener noreferrer">
+									<i class="fas fa-file-pdf mr-2"></i> Research Paper
+								</a>
+
+								<a href="https://end-net.aifatahi.space"
+								   class="bg-purple-600 hover:bg-purple-700 text-white px-4 py-2 rounded-md font-medium text-sm transition inline-flex items-center"
+								   target="_blank" rel="noopener noreferrer">
+									<i class="fas fa-code mr-2"></i> Code &amp; Weights
+								</a>
+
+								<a href="https://www.kaggle.com/datasets/alifatahi/mcnd-dataset-multi-class-brain-mri-scans/data"
+								   class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-md font-medium text-sm transition inline-flex items-center"
+								   target="_blank" rel="noopener noreferrer">
+									<i class="fas fa-database mr-2"></i> MCND Dataset
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!-- Project Metrics -->
+			<div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-12 max-w-4xl mx-auto">
+				<div class="bg-white p-6 rounded-lg shadow-sm text-center">
+					<div class="text-3xl font-bold text-blue-600 mb-2">96.45%</div>
+					<div class="text-sm text-gray-600">Classification Accuracy</div>
+				</div>
+
+				<div class="bg-white p-6 rounded-lg shadow-sm text-center">
+					<div class="text-3xl font-bold text-purple-600 mb-2">95.90%</div>
+					<div class="text-sm text-gray-600">Macro F1 Score</div>
+				</div>
+
+				<div class="bg-white p-6 rounded-lg shadow-sm text-center">
+					<div class="text-3xl font-bold text-green-600 mb-2">0.9983</div>
+					<div class="text-sm text-gray-600">Macro AUC</div>
+				</div>
+			</div>
+		</div>
+	</section>
 
     <!-- Publications Section -->
     <section id="publications" class="py-16 bg-white">
